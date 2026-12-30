@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-30",
+    "label": "Dec 30, 2026",
+    "url": "2026-12-30/",
+    "reviewed": "Dec 30, 2026",
+    "coverage": "December 16 - December 30, 2026"
+  },
+  {
     "date": "2026-12-23",
     "label": "Dec 23, 2026",
     "url": "2026-12-23/",
@@ -75,12 +82,5 @@
     "url": "2026-10-12/",
     "reviewed": "Oct 12, 2026",
     "coverage": "September 28 - October 12, 2026"
-  },
-  {
-    "date": "2026-10-05",
-    "label": "Oct 5, 2026",
-    "url": "2026-10-05/",
-    "reviewed": "Oct 5, 2026",
-    "coverage": "September 21 - October 5, 2026"
   }
 ]
